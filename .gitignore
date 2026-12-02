@@ -1,0 +1,10 @@
+# Fichiers Java compilés
+*.class
+
+# Logs
+*.log
+
+# Configuration VS Code et IDE
+.vscode/
+.idea/
+/mysql-connector-j-26.7.0/
